@@ -1,199 +1,663 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
+<!-- Nombre: Diego López -->
+<!-- Asignatura: Desarrollo Web -->
+<!-- Proyecto: CLL Consultorías Legales -->
+
 <head>
-<meta charset="UTF-8">
-  <meta name="description" content="asesorias legales.">
-  <meta name="keywords" content="asesorias legales, abogados, derecho corporativo, consultoría legal">
-  <meta name="author" content="John Doe">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Redaction:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
-<script src="https://unpkg.com/lucide@latest" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Diego López">
 
-<link rel="stylesheet" href="css/style.css">
+    <title>CLL | Consultorías Legales</title>
 
+    <link rel="stylesheet" href="ccs/style.css">
 
-<title>CLL | Asesoría Legal Empresarial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="js/script.js" defer></script>
 
 </head>
-<!-- Aquí inicia el desarrollo de cuerpo de la página -->
 
 <body>
-<!-- ENCABEZADO DE LA PÁGINA -->
-<header class="header-cll">
 
-    <div class="container header-inner">
-      <a href="#inicio" class="logo-cll">
-        <img src="img/Logo.png.png" alt="Logo CLL">
-      </a>
+    <!-- ENCABEZADO -->
 
+    <header class="header">
+        <div class="container header-inner">
 
-      <nav class="main-nav">
-        <ul>
-          <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#nosotros">Nosotros</a></li>
-          <li><a href="#beneficios">Beneficios</a></li>
-          <li><a href="#networking">Networking</a></li>
-          <li><a href="#contacto">Contacto</a></li>
-        </ul>
-        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero hacer una cita en CLL.')">
-          <i data-lucide="message-circle"></i> Enviar mensaje
-        </button>
-      </nav>
+            <a href="#inicio" class="logo">
+                <img src="img/Logo.png.png" alt="Logo CLL">
+                <span>CLL Consultorías Legales</span>
+            </a>
 
+            <button id="menu-toggle"
+                    class="menu-toggle"
+                    type="button"
+                    aria-label="Abrir menú"
+                    aria-expanded="false"
+                    aria-controls="mobile-nav">
 
-      <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">☰</button>
-    </div>
+                <i data-lucide="menu"></i>
 
-</header>
+            </button>
 
-<!--Inicio del contenido principal de la página-->
+            <nav id="mobile-nav" class="main-nav">
 
-<main>
+                <a href="#inicio" class="mobile-link">Inicio</a>
+                <a href="#servicios" class="mobile-link">Servicios</a>
+                <a href="#nosotros" class="mobile-link">Nosotros</a>
+                <a href="#beneficios" class="mobile-link">Beneficios</a>
+                <a href="#contacto" class="btn mobile-link">Contáctanos</a>
 
-  <!--HERO-->
-        <section id="inicio" class="container hero-section">
-    <div class="hero-content fade-in-up">
-        <p class="eyebrow">Asesoría Legal · Consultoría · trámite legal</p>
-        <h1 class="hero-title">CLL</h1>
-        <p class="hero-subtitle">
-           Asesoría Legal, buscando siempre la mejor solución para nuestros clientes, con un enfoque profesional y personalizado.
-        </p>
-        <a href="#menu" class="btn btn-coffee hero-cta">
-          Descubre nuestros productos <i data-lucide="arrow-right" class="icon-sm"></i>
-        </a>
-      </div>
-
-
-      <div class="hero-media">
-        <div class="hero-backdrop" aria-hidden="true"></div>
-        <img
-          src="img/hero.png.jpg"
-          alt="Asesoría Legal Empresarial"
-          width="1600"
-          height="1104"
-          class="hero-image"
-        />
-      </div>
-    </section>
-
-    <!--AQUI AGREGAR ALGO SOBRE NOSOTROS, MISION, VISION -->
-
-     <section id="nosotros" class="about-section">
-      <div class="container about-grid">
-        <img
-          src="img/correcion de datos.png"
-          alt="Servicios de CLL"
-          loading="lazy"
-          width="1008"
-          height="1200"
-          class="about-image"
-        />
-        <div>
-          <p class="eyebrow text-sand">Nosotros</p>
-          <h2 class="section-title">Nuestra Historia</h2>
-          <p class="about-text">
-            En  CLL creemos que la asesoría legal no es solo un servicio, sino una herramienta para empoderar a nuestros clientes y ayudarlos a alcanzar sus objetivos. Nuestra historia comenzó con la visión de ofrecer soluciones legales integrales, adaptadas a las necesidades de cada cliente, con un enfoque en la excelencia y la ética profesional.
-          </p>
-          <p class="about-text">
-           CLL nació de la iniciativa de un estudiante de Escuela Bancaria y Comercial, con la visión de acercar el mundo de las inversiones y el análisis empresarial a las nuevas generaciones. Surgió de la idea de que el conocimiento financiero no debería ser exclusivo de unos cuantos, sino una herramienta accesible para todos aquellos que buscan aprender, crecer y construir un futuro financiero sólido.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!--AQUI VAN NUESTROS SERVICIOS-->
-
-     <section id="menu" class="container menu-section">
-      <div class="section-header-center">
-        <p class="eyebrow">Nuestros Servicios</p>
-        <h2 class="section-title">Asesoría Legal, Corrección de Datos</h2>
-        <p class="muted-note">Aprende a proteger tus derechos y mejorar tu situación legal.</p>
-      </div>
-      <!--A continuación mis servicios -->
-
-      <div class="products-grid">
-
-      <!--SERVICIO 1- ANALISIS FINANCIERO-->
-        <article class="product-card">
-          <div class="product-image-wrap">
-            <img src="img/pensiones.png" alt="Asesoría Legal" loading="lazy" width="816" height="816" />
-          </div>
-          <div class="product-body">
-            <div class="product-header">
-              <h3>Asesoría Legal</h3>
-              <span class="product-price">$350</span>
-            </div>
-            <p class="product-desc">Obtén asesoría legal especializada para proteger tus derechos y mejorar tu situación legal.</p>
-          </div>
-        </article>
-
-        <!--SERVICIO 2- CURSO DE INVERSION Y ANALISIS DE EMPRESAS-->
-        <article class="product-card">
-          <div class="product-image-wrap">
-            <img src="img/divorcios. png.jpg" alt="Divorcios" loading="lazy" width="816" height="816" />
-          </div>
-          <div class="product-body">
-            <div class="product-header">
-              <h3>Divorcios</h3>
-              <span class="product-price">$800</span>
-            </div>
-            <p class="product-desc">Obtén asesoría especializada en casos de divorcio para proteger tus derechos y mejorar tu situación legal.</p>
-          </div>
-        </article>
-
-        <!--SERVICIO 3- Gestión de Portafolio-->
-        <article class="product-card">
-          <div class="product-image-wrap">
-            <img src="img/demanda.png" alt="Asesoría Legal" loading="lazy" width="816" height="816" />
-          </div>
-          <div class="product-body">
-            <div class="product-header">
-              <h3>Asesoría Legal</h3>
-              <span class="product-price">$350</span>
-            </div>
-            <p class="product-desc">Obtén asesoría legal especializada para proteger tus derechos y mejorar tu situación legal.</p>
-          </div>
-        </article>
-
+            </nav>
 
         </div>
-      </section>
+    </header>
+
+    <main>
+
+        <!-- INICIO -->
+
+        <section id="inicio" class="hero">
+
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+
+                    <p class="eyebrow">
+                        JUSTICIA | CONFIANZA | COMPROMISO
+                    </p>
+
+                    <h1>CLL Consultorías Legales</h1>
+
+                    <h2>Tu tranquilidad es nuestra prioridad.</h2>
+
+                    <p>
+                        Ofrecemos asesoría jurídica y soluciones legales
+                        personalizadas para proteger tus derechos,
+                        tu patrimonio y tu futuro.
+                    </p>
+
+                    <a href="#servicios" class="btn">
+
+                        Conoce nuestros servicios
+
+                        <i data-lucide="arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+                <div class="hero-media">
+
+                    <img src="img/hero.png.jpg"
+                         alt="Consultoría y asesoría jurídica"
+                         class="hero-image">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SERVICIOS LEGALES -->
+
+        <section id="servicios" class="services-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">ÁREAS DE ESPECIALIDAD</p>
+
+                    <h2>Nuestros servicios legales</h2>
+
+                    <p>
+                        Soluciones jurídicas adaptadas a tus necesidades.
+                    </p>
+
+                </div>
+
+                <div class="services-grid">
+
+                    <!-- PENSIONES -->
+
+                    <article class="service-card">
+
+                        <img src="img/pensiones.png"
+                             alt="Pensiones"
+                             loading="lazy">
+
+                        <div class="service-body">
+
+                            <i data-lucide="shield-check"></i>
+
+                            <h3>Pensiones</h3>
+
+                            <p>
+                                Asesoría para conocer tus derechos y realizar
+                                los trámites relacionados con tu pensión.
+                            </p>
+
+                            <a href="#contacto" class="service-link">
+                                Solicitar información →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- MODALIDAD 10 -->
+
+                    <article class="service-card">
+
+                        <img src="img/modalidad 10.png"
+                             alt="Modalidad 10"
+                             loading="lazy">
+
+                        <div class="service-body">
+
+                            <i data-lucide="briefcase"></i>
+
+                            <h3>Modalidad 10</h3>
+
+                            <p>
+                                Orientación sobre la incorporación de
+                                trabajadores independientes a la seguridad social.
+                            </p>
+
+                            <a href="#contacto" class="service-link">
+                                Solicitar información →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- MODALIDAD 40 -->
+
+                    <article class="service-card">
+
+                        <img src="img/modalidad 40.png"
+                             alt="Modalidad 40"
+                             loading="lazy">
+
+                        <div class="service-body">
+
+                            <i data-lucide="chart-line"></i>
+
+                            <h3>Modalidad 40</h3>
+
+                            <p>
+                                Asesoría sobre la continuación voluntaria
+                                en el régimen obligatorio del IMSS.
+                            </p>
+
+                            <a href="#contacto" class="service-link">
+                                Solicitar información →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- DIVORCIOS -->
+
+                    <article class="service-card">
+
+                        <img src="img/divorcios. png.jpg"
+                             alt="Divorcios"
+                             loading="lazy">
+
+                        <div class="service-body">
+
+                            <i data-lucide="users"></i>
+
+                            <h3>Divorcios</h3>
+
+                            <p>
+                                Acompañamiento jurídico durante procesos
+                                de divorcio y asuntos familiares.
+                            </p>
+
+                            <a href="#contacto" class="service-link">
+                                Solicitar información →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- DEMANDAS -->
+
+                    <article class="service-card">
+
+                        <img src="img/demanda.png"
+                             alt="Demandas legales"
+                             loading="lazy">
+
+                        <div class="service-body">
+
+                            <i data-lucide="gavel"></i>
+
+                            <h3>Demandas</h3>
+
+                            <p>
+                                Orientación y representación jurídica
+                                para la defensa de tus derechos.
+                            </p>
+
+                            <a href="#contacto" class="service-link">
+                                Solicitar información →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- CORRECCIÓN DE DATOS -->
+
+                    <article class="service-card">
+
+                        <img src="img/correcion de datos.png"
+                             alt="Corrección de datos"
+                             loading="lazy">
+
+                        <div class="service-body">
+
+                            <i data-lucide="file-pen-line"></i>
+
+                            <h3>Corrección de datos</h3>
+
+                            <p>
+                                Apoyo en la corrección y actualización
+                                de información en documentos oficiales.
+                            </p>
+
+                            <a href="#contacto" class="service-link">
+                                Solicitar información →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- ÓRDENES DE ALEJAMIENTO -->
+
+                    <article class="service-card">
+
+                        <img src="img/orden de alejamiento.png"
+                             alt="Órdenes de alejamiento"
+                             loading="lazy">
+
+                        <div class="service-body">
+
+                            <i data-lucide="shield"></i>
+
+                            <h3>Órdenes de alejamiento</h3>
+
+                            <p>
+                                Orientación jurídica sobre medidas de
+                                protección para tu seguridad y bienestar.
+                            </p>
+
+                            <a href="#contacto" class="service-link">
+                                Solicitar información →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- NOSOTROS -->
+
+        <section id="nosotros" class="about-section">
+
+            <div class="container about-grid">
+
+                <img src="img/imagen.png"
+                     alt="CLL Consultorías Legales"
+                     class="about-image"
+                     loading="lazy">
+
+                <div class="about-content">
+
+                    <p class="eyebrow">CONOCE NUESTRA EMPRESA</p>
+
+                    <h2>Comprometidos con la justicia</h2>
+
+                    <p>
+                        En CLL Consultorías Legales buscamos brindar
+                        soluciones jurídicas con responsabilidad,
+                        profesionalismo y transparencia.
+                    </p>
+
+                    <h3>Nuestra misión</h3>
+
+                    <p>
+                        Proporcionar asesoría legal accesible y confiable,
+                        protegiendo los derechos e intereses de nuestros clientes.
+                    </p>
+
+                    <h3>Nuestra visión</h3>
+
+                    <p>
+                        Ser una consultoría legal reconocida por su
+                        compromiso, ética profesional y calidad en el servicio.
+                    </p>
+
+                    <h3>Nuestros valores</h3>
+
+                    <p>
+                        Honestidad, responsabilidad, respeto,
+                        confidencialidad y compromiso.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- BENEFICIOS -->
+
+        <section id="beneficios" class="benefits-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">NUESTRO COMPROMISO</p>
+
+                    <h2>¿Por qué elegirnos?</h2>
+
+                </div>
+
+                <div class="benefits-grid">
+
+                    <article class="benefit-card">
+
+                        <i data-lucide="scale"></i>
+
+                        <h3>Profesionalismo</h3>
+
+                        <p>
+                            Atención responsable y comprometida
+                            con tus necesidades legales.
+                        </p>
+
+                    </article>
+
+                    <article class="benefit-card">
+
+                        <i data-lucide="lock"></i>
+
+                        <h3>Confidencialidad</h3>
+
+                        <p>
+                            Tratamos tu información personal
+                            con respeto y discreción.
+                        </p>
+
+                    </article>
+
+                    <article class="benefit-card">
+
+                        <i data-lucide="handshake"></i>
+
+                        <h3>Atención personalizada</h3>
+
+                        <p>
+                            Analizamos cada situación para ofrecerte
+                            una orientación adecuada.
+                        </p>
+
+                    </article>
+
+                    <article class="benefit-card">
+
+                        <i data-lucide="file-check"></i>
+
+                        <h3>Transparencia</h3>
+
+                        <p>
+                            Información clara durante cada etapa
+                            de tu proceso legal.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACTO -->
+
+        <section id="contacto" class="contact-section">
+
+            <div class="container contact-grid">
+
+                <div class="contact-info">
+
+                    <p class="eyebrow">ESTAMOS PARA AYUDARTE</p>
+
+                    <h2>Agenda tu consulta legal</h2>
+
+                    <p>
+                        Cuéntanos tu situación y conoce las opciones
+                        jurídicas disponibles para ti.
+                    </p>
+
+                    <ul class="contact-list">
+
+                        <li>
+                            <i data-lucide="scale"></i>
+                            CLL Consultorías Legales
+                        </li>
+
+                        <li>
+                            <i data-lucide="calendar"></i>
+                            Atención previa cita
+                        </li>
+
+                        <li>
+                            <i data-lucide="shield-check"></i>
+                            Atención personalizada y confidencial
+                        </li>
+
+                        <li>
+                            <i data-lucide="map-pin"></i>
+                            Consulta nuestra ubicación
+                        </li>
+
+                    </ul>
+
+                    <!-- BOTONES DE CONTACTO -->
+
+                    <div class="contact-buttons">
+
+<!-- BOTONES DE CONTACTO -->
+
+<div class="contact-buttons">
+
+    <!-- GOOGLE MAPS -->
+
+    <a href="https://www.google.com/maps/search/?api=1&query=CLL+Consultorias+Legales"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="maps-btn">
+
+        <i data-lucide="map-pin"></i>
+        Ver ubicación en Google Maps
+
+    </a>
+
+    <!-- WHATSAPP -->
+
+    <a href="https://wa.me/525527478711?text=Hola%2C%20me%20interesa%20recibir%20asesoria%20legal."
+       target="_blank"
+       rel="noopener noreferrer"
+       class="whatsapp-btn">
+
+        <i data-lucide="message-circle"></i>
+        Contáctanos por WhatsApp
+
+    </a>
+
+    <!-- INSTAGRAM -->
+
+    <a href="https://www.instagram.com/diego.lz_h/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="instagram-btn">
+
+        <i data-lucide="instagram"></i>
+        Síguenos en Instagram
+
+    </a>
+
+</div>
 
 
-    </main><!--FIN DEL CONTENIDO DE LA PAGINA-->
+              
 
-<!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a href="#inicio" class="logo logo-light" aria-label="EQUITY, inicio">
-        
-        <span class="logo-text">CLL </span>
-      </a>
+                        </a>
 
+                    </div>
 
-      <nav class="footer-nav" aria-label="Navegación pie de página">
-        <a href="#inicio">Inicio</a>
-        <a href="#nosotros">Nosotros</a>
-        <a href="#beneficios">Beneficios</a>
-        <a href="#networking">Networking</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
+                </div>
 
+                <!-- FORMULARIO -->
 
-      <div class="social-links">
-        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
-        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
-      </div>
-    </div>
+                <form id="contact-form"
+                      class="contact-form"
+                      novalidate>
 
+                    <h3>Solicita información</h3>
 
-    <p class="copyright">
-      © <span id="current-year"></span> CLL. Todos los derechos reservados.
-    </p>
-  </footer>
+                    <div class="form-group">
+
+                        <label for="name">Nombre completo</label>
+
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="Escribe tu nombre"
+                               maxlength="100"
+                               required>
+
+                        <p id="error-name"
+                           class="error-text"
+                           aria-live="polite"></p>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="email">Correo electrónico</label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="correo@ejemplo.com"
+                               required>
+
+                        <p id="error-email"
+                           class="error-text"
+                           aria-live="polite"></p>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="message">Mensaje</label>
+
+                        <textarea id="message"
+                                  name="message"
+                                  rows="5"
+                                  maxlength="1000"
+                                  placeholder="Indica el servicio que te interesa, sin incluir datos confidenciales."
+                                  required></textarea>
+
+                        <p id="error-message"
+                           class="error-text"
+                           aria-live="polite"></p>
+
+                    </div>
+
+                    <button type="submit" class="btn-formulario">
+
+                        Validar solicitud
+
+                        <i data-lucide="send"></i>
+
+                    </button>
+
+                    <p id="form-status"
+                       class="form-status"
+                       role="status"
+                       hidden></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <div>
+
+                <h3>CLL Consultorías Legales</h3>
+
+                <p>Justicia, confianza y compromiso.</p>
+
+            </div>
+
+            <nav class="footer-nav">
+
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+
+            </nav>
+
+        </div>
+
+        <div class="copyright">
+
+            © <span id="current-year"></span>
+            CLL Consultorías Legales.
+            Todos los derechos reservados.
+
+            <p>
+                Desarrollado por Diego López | Desarrollo Web
+            </p>
+
+        </div>
+
+    </footer>
 
 </body>
+
 </html>
